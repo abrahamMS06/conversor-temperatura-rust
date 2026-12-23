@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Sistema / temporales
+Thumbs.db
+.DS_Store
+*.log
+desktop.ini
